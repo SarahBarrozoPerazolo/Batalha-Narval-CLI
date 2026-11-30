@@ -24,7 +24,7 @@ Este projeto foi construído sem interface gráfica para priorizar o domínio da
 * `exibicao.py`: Responsável pela formatação visual do menu, tabuleiro e mensagens no terminal.
 * `persistencia.py`: Gerencia a leitura e escrita das pontuações no arquivo `ranking.txt`.
 
-## 🚀 Como Executar
+## Como Executar
 1. Certifique-se de ter o **Python 3** instalado.
 2. Clone o repositório:
    ```bash
