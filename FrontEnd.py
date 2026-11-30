@@ -7,11 +7,11 @@ def converter_coordenada(coord_str):
     coord_str = coord_str.strip().upper()
     if coord_str == '-1':
         return -1, -1
-    if len(coord_str) < 2 or len(coord_str) > 3:
+    if len(coord_str) < 2 or len(coord_str) > 2:
         return None
 
     linha_letra = coord_str[0]
-    if linha_letra not in "ABCDEF":
+    if linha_letra not in 'ABCDEF':
         return None
 
     try:
@@ -29,6 +29,7 @@ def converter_coordenada(coord_str):
 
 def jogar():
     tabuleiro = Tabuleiro()
+    exibicao.mostrar_caracteres_usados()
 
     while True:
         exibicao.mostrar_tabuleiro(
@@ -38,7 +39,7 @@ def jogar():
             tabuleiro.afundados_submarinos
         )
 
-        coord_str = input("Digite a posição (ex: A1, C3) ou -1 para sair: ")
+        coord_str = input("Digite a posição (ex: A1, C4) ou -1 para sair: ")
         coords = converter_coordenada(coord_str)
 
         if coords == (-1, -1):
@@ -54,7 +55,7 @@ def jogar():
         linha, coluna = coords
         valor = tabuleiro.tabuleiro[linha][coluna]
 
-        if valor in ['X', '_', '\u2316']:
+        if valor in ['X', '_', '\u25d2']:
             print("Você já jogou nessa posição. Tente outra.")
             input("Pressione Enter para continuar...")
             continue
